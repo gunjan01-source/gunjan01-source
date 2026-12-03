@@ -2,7 +2,7 @@
 
 **BCA Student | Aspiring Data Scientist | Machine Learning Enthusiast**
 
-I turn raw data into meaningful insights. Currently building end-to-end ML projects and strengthening my foundations in Data Science, AI, and analytics.
+I turn raw data into meaningful insights. Currently building end-to-end ML projects and strengthening my foundations in Data Science, AI.
 
 ---
 
