@@ -82,12 +82,12 @@ I'm always learning, experimenting, and building something new. Feel free to rea
   <a href="https://github.com/gunjan01-source">
     <img src="https://img.shields.io/badge/GitHub-gunjan01_source-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:your.gunjan010908@gmail.com.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/in/yourusername">
+  <!-- <a href="https://linkedin.com/in/yourusername">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  </a> -->
 </div>
 
 ---
